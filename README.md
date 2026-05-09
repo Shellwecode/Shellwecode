@@ -4,7 +4,7 @@
 Hi, I'm a product designer who loves doodles and sci-fi.
 
 <p align="left">
-<img width="320" height="320" alt="astro" src="https://github.com/user-attachments/assets/1a56d15b-3ad0-4764-83d0-4ec4188ad4e8" />
+<img width="160" height="160" alt="astro" src="https://github.com/user-attachments/assets/1a56d15b-3ad0-4764-83d0-4ec4188ad4e8" />
 </p>
 
 <div align="left">
