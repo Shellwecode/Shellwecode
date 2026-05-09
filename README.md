@@ -1,5 +1,19 @@
-## Hi there 👋
-<img width="360" height="360" alt="astro" src="https://github.com/user-attachments/assets/1a56d15b-3ad0-4764-83d0-4ec4188ad4e8" />
+## @shellie hu 🔭🧣🐚📀
+
+
+Hi, I'm a product designer who loves doodles and sci-fi.
+
+<p align="left">
+<img width="320" height="320" alt="astro" src="https://github.com/user-attachments/assets/1a56d15b-3ad0-4764-83d0-4ec4188ad4e8" />
+</p>
+
+<div align="left">
+
+[ site 🌳 ](https://shelliehxx.com),[ work in progress 🌱 ](https://uncovered-fog-f1a.notion.site/Shellie-Hu-3538473c0c1a80b38d6dd7ca68edcfff)
+
+</div>
+
+
 
 <!--
 **Shellwecode/Shellwecode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
