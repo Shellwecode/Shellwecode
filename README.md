@@ -1,4 +1,5 @@
 ## Hi there 👋
+<img width="360" height="360" alt="astro" src="https://github.com/user-attachments/assets/1a56d15b-3ad0-4764-83d0-4ec4188ad4e8" />
 
 <!--
 **Shellwecode/Shellwecode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
